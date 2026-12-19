@@ -1,0 +1,11 @@
+# library spw_core
+../../spacewire_light/trunk/rtl/vhdl/spwpkg.vhd
+../../spacewire_light/trunk/rtl/vhdl/syncdff.vhd
+../../spacewire_light/trunk/rtl/vhdl/spwram.vhd
+../../spacewire_light/trunk/rtl/vhdl/spwrecvfront_generic.vhd
+../../spacewire_light/trunk/rtl/vhdl/spwrecvfront_fast.vhd
+../../spacewire_light/trunk/rtl/vhdl/spwrecv.vhd
+../../spacewire_light/trunk/rtl/vhdl/spwxmit.vhd
+../../spacewire_light/trunk/rtl/vhdl/spwxmit_fast.vhd
+../../spacewire_light/trunk/rtl/vhdl/spwlink.vhd
+../../spacewire_light/trunk/rtl/vhdl/spwstream.vhd
